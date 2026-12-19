@@ -1,0 +1,17 @@
+# Selection context and origin
+
+Checked **14 December 2026 (Asia/Jakarta)**. These primary sources establish recent engineering activity and useful problem context, not verified Trending, star growth, adoption, market demand or local performance.
+
+- [oasdiff v1.44.0](https://github.com/oasdiff/oasdiff/releases/tag/v1.44.0), published 13 December 2026 at 20:52:06 UTC: shared-schema required-property findings and Go API changes. [v1.43.0](https://github.com/oasdiff/oasdiff/releases/tag/v1.43.0), published 10 December at 20:22:00 UTC, discusses request/response direction, closed-object and webhook semantics. This motivates explicitly bounded directional checks; this lab does not implement those full semantics.
+- [Qdrant v1.20.3](https://github.com/qdrant/qdrant/releases/tag/v1.20.3), published 1 December at 12:51:01 UTC: current retrieval/filter engineering context. A new retrieval repo would duplicate LMS; prefer a held-out/embedding comparison there.
+- [Ultralytics v8.4.237](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.237), published 13 December at 22:29:54 UTC: tracking and export fixes/guidance. Vision fits the research CV but dataset/model rights, labels and CPU evaluation protocol remain unresolved. No model/code/dataset is imported.
+
+All implementation, manifests and tests here are original Efanntyo work under the root MIT license. No oasdiff code, test fixture, release prose or upstream algorithm implementation is copied or vendored. Its Apache-2.0 code is referenced as context, not adapted or claimed as our work. No new third-party runtime dependency. A future adaptation must record its exact source commit, original license/notices and modifications before publication. The release tags above pin context URLs, not this implementation's code provenance; use the implementation Git commit to reproduce this lab.
+
+## Selection retained — checked 17 December 2026 (WIB)
+
+[oasdiff v1.46.0](https://github.com/oasdiff/oasdiff/releases/tag/v1.46.0), published 16 December at 22:28:37 UTC, extends webhook/path handling and changes machine-report/Go API shapes. This is fresh contract/report engineering activity, supporting clear report-type boundaries; it is not verified Trending/star growth or this lab's OpenAPI coverage. [Qdrant v1.20.4](https://github.com/qdrant/qdrant/releases/tag/v1.20.4), published 15 December at 13:04:42 UTC, addresses named-vector deletion/consensus. Keep retrieval work in LMS. [Ultralytics v8.4.244](https://github.com/ultralytics/ultralytics/releases/tag/v8.4.244), published 16 December at 21:55:32 UTC, updates tracking/OCR/export guidance; vision rights/labels/CPU protocol remain unresolved. No release's performance/adoption claims are adopted as our results; no implementation/model/data copied. The 14 December CV-reviewed backend/testing fit remains the basis; no new skill/client-history claim.
+
+## Publication check — 19 December 2026 (WIB)
+
+Fresh official releases/latest API still identifies [oasdiff v1.46.0](https://github.com/oasdiff/oasdiff/releases/tag/v1.46.0), published 16 December 2026 at 22:28:37 UTC (17 December, 05:28:37 WIB). The release changes webhook/path handling and machine-report/Go API contracts. This verifies recent engineering activity; it does not establish Trending rank, star growth or market demand. No code or release text is adapted. Retain the already-developed distinct candidate.

@@ -1,0 +1,20 @@
+name: Tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s . -v
+      - run: python demo.py > actual-demo.json && diff -u demo-output.json actual-demo.json
+      - run: python demo_witnesses.py > actual-witness.json && diff -u witness-demo-output.json actual-witness.json
+      - run: python demo_scope.py > actual-scope.json && diff -u scope-demo-output.json actual-scope.json
+      - run: python finite_domain.py > actual-finite.json && diff -u finite-domain-output.json actual-finite.json
